@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "twixvisuals",
+	"version": "${version}",
+	"name": "TwixVisuals",
+	"description": "Unique lightweight PvP visuals optimized for mobile GPUs.",
+	"authors": [
+		"Twix"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.twixvisuals.TwixVisualsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
